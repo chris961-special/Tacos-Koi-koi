@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menú | Tacos KOI KOI</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="icon" type="image/png" href="imagenes/favicon.png">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <h1>Tacos KOI KOI</h1>
+    <nav>
+    <a href="index.html">Inicio</a>
+    <a href="menu.html" class="activo" aria-current="page">Menú</a>
+    <a href="pedidos.html">Pedidos</a>
+    <a href="contacto.html">Contacto</a>
+</nav>
+  </header>
+
+  <main>
+    <section id="menu">
+      <h2 class="titulo-seccion">Nuestro menú</h2>
+
+      <div class="menu-layout">
+
+        <aside class="presentacion-taqueria">
+          <div class="presentacion-icono">🌮</div>
+          <h2>¡Bienvenidos a Tacos KOI KOI!</h2>
+          <p>
+            Somos una taquería que celebra el sabor de México. Preparamos
+            nuestros tacos al momento, con ingredientes frescos, tortillas
+            calientitas y recetas llenas de tradición.
+          </p>
+          <p>
+            Elige tus favoritos, personalízalos con tus ingredientes preferidos
+            y arma un pedido delicioso.
+          </p>
+        </aside>
+
+        <div class="contenedor-productos" id="menu-productos">
+
+          <article class="tarjeta">
+            <div class="emoji-comida">🌮</div>
+            <h3>Taco de suadero</h3>
+            <p>Suadero en tortilla de maíz.</p>
+            <fieldset class="ingredientes">
+              <legend>Elige tus ingredientes:</legend>
+              <label><input type="checkbox" value="Cebolla"> Cebolla</label>
+              <label><input type="checkbox" value="Cilantro"> Cilantro</label>
+              <label><input type="checkbox" value="Piña"> Piña</label>
+              <label><input type="checkbox" value="Salsa"> Salsa</label>
+            </fieldset>
+            <label class="campo-cantidad">Cantidad:
+              <input class="cantidad" type="number" value="1" min="1">
+            </label>
+            <p class="precio">$22</p>
+            <button type="button">Agregar al pedido</button>
+          </article>
+
+          <article class="tarjeta">
+            <div class="emoji-comida">🌮</div>
+            <h3>Taco de chorizo</h3>
+            <p>Chorizo doradito en tortilla de maíz.</p>
+            <fieldset class="ingredientes">
+              <legend>Elige tus ingredientes:</legend>
+              <label><input type="checkbox" value="Cebolla"> Cebolla</label>
+              <label><input type="checkbox" value="Cilantro"> Cilantro</label>
+              <label><input type="checkbox" value="Piña"> Piña</label>
+              <label><input type="checkbox" value="Salsa"> Salsa</label>
+            </fieldset>
+            <label class="campo-cantidad">Cantidad:
+              <input class="cantidad" type="number" value="1" min="1">
+            </label>
+            <p class="precio">$22</p>
+            <button type="button">Agregar al pedido</button>
+          </article>
+
+          <article class="tarjeta">
+            <div class="emoji-comida">🌮</div>
+            <h3>Taco de pollo</h3>
+            <p>Pollo asado en tortilla de maíz.</p>
+            <fieldset class="ingredientes">
+              <legend>Elige tus ingredientes:</legend>
+              <label><input type="checkbox" value="Cebolla"> Cebolla</label>
+              <label><input type="checkbox" value="Cilantro"> Cilantro</label>
+              <label><input type="checkbox" value="Piña"> Piña</label>
+              <label><input type="checkbox" value="Salsa"> Salsa</label>
+            </fieldset>
+            <label class="campo-cantidad">Cantidad:
+              <input class="cantidad" type="number" value="1" min="1">
+            </label>
+            <p class="precio">$23</p>
+            <button type="button">Agregar al pedido</button>
+          </article>
+
+          <article class="tarjeta">
+            <div class="emoji-comida">🌮</div>
+            <h3>Taco campechano</h3>
+            <p>Mezcla de bistec y chorizo en tortilla de maíz.</p>
+            <fieldset class="ingredientes">
+              <legend>Elige tus ingredientes:</legend>
+              <label><input type="checkbox" value="Cebolla"> Cebolla</label>
+              <label><input type="checkbox" value="Cilantro"> Cilantro</label>
+              <label><input type="checkbox" value="Piña"> Piña</label>
+              <label><input type="checkbox" value="Salsa"> Salsa</label>
+            </fieldset>
+            <label class="campo-cantidad">Cantidad:
+              <input class="cantidad" type="number" value="1" min="1">
+            </label>
+            <p class="precio">$23</p>
+            <button type="button">Agregar al pedido</button>
+          </article>
+
+          <article class="tarjeta">
+            <div class="emoji-comida">🌮</div>
+            <h3>Taco de carne enchilada</h3>
+            <p>Carne sazonada con chile guajillo en tortilla de maíz.</p>
+            <fieldset class="ingredientes">
+              <legend>Elige tus ingredientes:</legend>
+              <label><input type="checkbox" value="Cebolla"> Cebolla</label>
+              <label><input type="checkbox" value="Cilantro"> Cilantro</label>
+              <label><input type="checkbox" value="Piña"> Piña</label>
+              <label><input type="checkbox" value="Salsa"> Salsa</label>
+            </fieldset>
+            <label class="campo-cantidad">Cantidad:
+              <input class="cantidad" type="number" value="1" min="1">
+            </label>
+            <p class="precio">$25</p>
+            <button type="button">Agregar al pedido</button>
+          </article>
+
+          <article class="tarjeta">
+            <div class="emoji-comida">🌮</div>
+            <h3>Taco de longaniza</h3>
+            <p>Longaniza sazonada con especias en tortilla de maíz.</p>
+            <fieldset class="ingredientes">
+              <legend>Elige tus ingredientes:</legend>
+              <label><input type="checkbox" value="Cebolla"> Cebolla</label>
+              <label><input type="checkbox" value="Cilantro"> Cilantro</label>
+              <label><input type="checkbox" value="Piña"> Piña</label>
+              <label><input type="checkbox" value="Salsa"> Salsa</label>
+            </fieldset>
+            <label class="campo-cantidad">Cantidad:
+              <input class="cantidad" type="number" value="1" min="1">
+            </label>
+            <p class="precio">$25</p>
+            <button type="button">Agregar al pedido</button>
+          </article>
+
+          <article class="tarjeta">
+            <div class="emoji-comida">🌮</div>
+            <h3>Taco de carnitas</h3>
+            <p>Carne desmenuzada en tortilla de maíz.</p>
+            <fieldset class="ingredientes">
+              <legend>Elige tus ingredientes:</legend>
+              <label><input type="checkbox" value="Cebolla"> Cebolla</label>
+              <label><input type="checkbox" value="Cilantro"> Cilantro</label>
+              <label><input type="checkbox" value="Piña"> Piña</label>
+              <label><input type="checkbox" value="Salsa"> Salsa</label>
+            </fieldset>
+            <label class="campo-cantidad">Cantidad:
+              <input class="cantidad" type="number" value="1" min="1">
+            </label>
+            <p class="precio">$23</p>
+            <button type="button">Agregar al pedido</button>
+          </article>
+
+          <article class="tarjeta">
+            <div class="emoji-comida">🌮</div>
+            <h3>Taco de birria</h3>
+            <p>Carne jugosa en tortilla de maíz.</p>
+            <fieldset class="ingredientes">
+              <legend>Elige tus ingredientes:</legend>
+              <label><input type="checkbox" value="Cebolla"> Cebolla</label>
+              <label><input type="checkbox" value="Cilantro"> Cilantro</label>
+              <label><input type="checkbox" value="Piña"> Piña</label>
+              <label><input type="checkbox" value="Salsa"> Salsa</label>
+            </fieldset>
+            <label class="campo-cantidad">Cantidad:
+              <input class="cantidad" type="number" value="1" min="1">
+            </label>
+            <p class="precio">$24</p>
+            <button type="button">Agregar al pedido</button>
+          </article>
+
+          <article class="tarjeta">
+            <div class="emoji-comida">🌮</div>
+            <h3>Taco de barbacoa</h3>
+            <p>Carne ahumada en tortilla de maíz.</p>
+            <fieldset class="ingredientes">
+              <legend>Elige tus ingredientes:</legend>
+              <label><input type="checkbox" value="Cebolla"> Cebolla</label>
+              <label><input type="checkbox" value="Cilantro"> Cilantro</label>
+              <label><input type="checkbox" value="Piña"> Piña</label>
+              <label><input type="checkbox" value="Salsa"> Salsa</label>
+            </fieldset>
+            <label class="campo-cantidad">Cantidad:
+              <input class="cantidad" type="number" value="1" min="1">
+            </label>
+            <p class="precio">$22</p>
+            <button type="button">Agregar al pedido</button>
+          </article>
+
+          <article class="tarjeta">
+            <div class="emoji-comida">🌮</div>
+            <h3>Taco de tinga</h3>
+            <p>Tinga de pollo a la mexicana en tortilla de maíz.</p>
+            <fieldset class="ingredientes">
+              <legend>Elige tus ingredientes:</legend>
+              <label><input type="checkbox" value="Cebolla"> Cebolla</label>
+              <label><input type="checkbox" value="Cilantro"> Cilantro</label>
+              <label><input type="checkbox" value="Piña"> Piña</label>
+              <label><input type="checkbox" value="Salsa"> Salsa</label>
+            </fieldset>
+            <label class="campo-cantidad">Cantidad:
+              <input class="cantidad" type="number" value="1" min="1">
+            </label>
+            <p class="precio">$20</p>
+            <button type="button">Agregar al pedido</button>
+          </article>
+
+          <article class="tarjeta">
+            <div class="emoji-comida">🌮</div>
+            <h3>Taco de bistec</h3>
+            <p>Carne asada en tortilla de maíz.</p>
+            <fieldset class="ingredientes">
+              <legend>Elige tus ingredientes:</legend>
+              <label><input type="checkbox" value="Cebolla"> Cebolla</label>
+              <label><input type="checkbox" value="Cilantro"> Cilantro</label>
+              <label><input type="checkbox" value="Piña"> Piña</label>
+              <label><input type="checkbox" value="Salsa"> Salsa</label>
+            </fieldset>
+            <label class="campo-cantidad">Cantidad:
+              <input class="cantidad" type="number" value="1" min="1">
+            </label>
+            <p class="precio">$20</p>
+            <button type="button">Agregar al pedido</button>
+          </article>
+
+          <article class="tarjeta">
+            <div class="emoji-comida">🌮</div>
+            <h3>Taco de cochinita pibil</h3>
+            <p>Carne de cerdo marinada en tortilla de maíz.</p>
+            <fieldset class="ingredientes">
+              <legend>Elige tus ingredientes:</legend>
+              <label><input type="checkbox" value="Cebolla"> Cebolla</label>
+              <label><input type="checkbox" value="Cilantro"> Cilantro</label>
+              <label><input type="checkbox" value="Piña"> Piña</label>
+              <label><input type="checkbox" value="Salsa"> Salsa</label>
+            </fieldset>
+            <label class="campo-cantidad">Cantidad:
+              <input class="cantidad" type="number" value="1" min="1">
+            </label>
+            <p class="precio">$25</p>
+            <button type="button">Agregar al pedido</button>
+          </article>
+
+          <article class="tarjeta">
+            <div class="emoji-comida">🌮</div>
+            <h3>Tacos de canasta</h3>
+            <p>Tacos suaves de chicharrón en tortilla de maíz.</p>
+            <fieldset class="ingredientes">
+              <legend>Elige tus ingredientes:</legend>
+              <label><input type="checkbox" value="Cebolla"> Cebolla</label>
+              <label><input type="checkbox" value="Cilantro"> Cilantro</label>
+              <label><input type="checkbox" value="Piña"> Piña</label>
+              <label><input type="checkbox" value="Salsa"> Salsa</label>
+            </fieldset>
+            <label class="campo-cantidad">Cantidad:
+              <input class="cantidad" type="number" value="1" min="1">
+            </label>
+            <p class="precio">$25</p>
+            <button type="button">Agregar al pedido</button>
+          </article>
+
+          <article class="tarjeta">
+            <div class="emoji-comida">🌮</div>
+            <h3>Tacos dorados</h3>
+            <p>Con opción de carne, pollo o tinga, acompañados de tortilla dorada.</p>
+            <fieldset class="ingredientes">
+              <legend>Elige tus ingredientes:</legend>
+              <label><input type="checkbox" value="Crema"> Crema</label>
+              <label><input type="checkbox" value="Cilantro"> Cilantro</label>
+              <label><input type="checkbox" value="Lechuga"> Lechuga</label>
+              <label><input type="checkbox" value="Queso"> Queso</label>
+              <label><input type="checkbox" value="Salsa"> Salsa</label>
+            </fieldset>
+            <label class="campo-cantidad">Cantidad:
+              <input class="cantidad" type="number" value="1" min="1">
+            </label>
+            <p class="precio">$25</p>
+            <button type="button">Agregar al pedido</button>
+          </article>
+
+          <article class="tarjeta">
+            <div class="emoji-comida">🌮</div>
+            <h3>Taco de tripa</h3>
+            <p>Tripa de res en tortilla de maíz.</p>
+            <fieldset class="ingredientes">
+              <legend>Elige tus ingredientes:</legend>
+              <label><input type="checkbox" value="Cebolla"> Cebolla</label>
+              <label><input type="checkbox" value="Cilantro"> Cilantro</label>
+              <label><input type="checkbox" value="Piña"> Piña</label>
+              <label><input type="checkbox" value="Salsa"> Salsa</label>
+            </fieldset>
+            <label class="campo-cantidad">Cantidad:
+              <input class="cantidad" type="number" value="1" min="1">
+            </label>
+            <p class="precio">$25</p>
+            <button type="button">Agregar al pedido</button>
+          </article>
+
+        </div>
+
+        <aside id="pedido" class="tu-pedido">
+          <h2>Tu pedido</h2>
+          <ul id="lista-pedido">
+            <li>Aún no has agregado tacos.</li>
+          </ul>
+          <p><strong>Total: $<span id="total-pedido">0</span></strong></p>
+          <button type="button" id="vaciar-pedido">Vaciar pedido</button>
+        </aside>
+
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>¡Gracias por visitar Tacos KOI KOI!</p>
+      <a href="contacto.html" class="boton-contacto">Ir a contacto</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Tacos KOI KOI</p>
+  </footer>
+</body>
+</html>
