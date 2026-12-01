@@ -1,0 +1,175 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #30231f;
+  background-color: #fff8ef;
+}
+
+header {
+  padding: 16px;
+  background-color: #7b241c;
+  color: white;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 10px;
+  font-size: 2rem;
+}
+
+nav a {
+  display: inline-block;
+  margin: 0 12px;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+nav a.activo {
+  color: #ffe3a3;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+main {
+  width: min(1000px, 92%);
+  margin: 32px auto;
+}
+
+.panel-pedidos {
+  background-color: white;
+  padding: 26px;
+  border-radius: 16px;
+  box-shadow: 0 3px 12px #00000014;
+}
+
+.encabezado-pedidos {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.encabezado-pedidos h2 {
+  margin: 0 0 6px;
+  color: #a33b24;
+}
+
+.encabezado-pedidos p {
+  margin: 0;
+  color: #4f3b34;
+}
+
+.boton-secundario {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #7b241c;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.boton-secundario:hover {
+  background-color: #a33b24;
+}
+
+.lista-historial {
+  display: grid;
+  gap: 16px;
+}
+
+.ticket-pedido {
+  background-color: #fffaf5;
+  border: 1px solid #f0dfd0;
+  border-radius: 12px;
+  padding: 18px;
+}
+
+.ticket-cabecera {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  border-bottom: 1px solid #f0dfd0;
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+}
+
+.ticket-cabecera h3 {
+  margin: 0;
+  color: #7b241c;
+}
+
+.ticket-fecha {
+  font-size: 0.9rem;
+  color: #5c463f;
+}
+
+.ticket-lista {
+  margin: 0 0 12px;
+  padding-left: 20px;
+}
+
+.ticket-lista li {
+  margin-bottom: 6px;
+}
+
+.ticket-total {
+  margin: 0;
+  font-weight: bold;
+  font-size: 1.05rem;
+  color: #a33b24;
+  text-align: right;
+}
+
+.sin-pedidos {
+  text-align: center;
+  padding: 28px 16px;
+  background-color: #fffaf5;
+  border: 1px dashed #d8c3b2;
+  border-radius: 12px;
+}
+
+.sin-pedidos a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background-color: #7b241c;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.sin-pedidos a:hover {
+  background-color: #a33b24;
+}
+
+footer {
+  padding: 15px;
+  background-color: #30231f;
+  color: white;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  nav a {
+    margin: 6px 8px;
+  }
+
+  .panel-pedidos {
+    padding: 18px;
+  }
+}
